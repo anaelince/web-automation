@@ -3,6 +3,9 @@
 Playwright + TypeScript base project for the final exam.
 Full exam statement: [`EXAM.md`](EXAM.md) · Submission template: [`SUBMISSION.md`](SUBMISSION.md)
 
+> **Schedule: 08:30 – 10:00.** Commit and push to your fork while you work, but open the
+> Pull Request **only at the end (09:45 – 10:00)**. Commits after **10:00** are not graded.
+
 ## 1. Setup (~5 min)
 
 ```powershell
@@ -76,7 +79,8 @@ submission and review channel.
 4. Complete `SUBMISSION.md` (Exercises 1 and 2 + Theory section) and paste the output of
    `npx playwright test tests/cart tests/checkout`.
 5. Add a screenshot of the HTML report as `evidence/report.png` (do not commit `playwright-report/`).
-6. **Push** your branch to your fork and open the PR to `anaelince/toolshop-exam-base:main`:
+6. **Push** your branch to your fork. **Between 09:45 and 10:00**, open the PR to
+   `anaelince/toolshop-exam-base:main` (do not open it earlier):
 
    ```powershell
    git push -u origin exam/perez-juan
@@ -84,7 +88,8 @@ submission and review channel.
 
    - **PR title:** `[Final Exam] Perez Juan`
    - The description uses the automatic template — complete it.
-7. The time of your **last commit** before the deadline is your submission time. Later commits are not graded.
+7. The deadline is **10:00**. The time of your **last commit** before 10:00 is your submission time.
+   Later commits are not graded.
 
 ### 5.2 Commit format (Conventional Commits)
 

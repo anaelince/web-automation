@@ -7,6 +7,7 @@
 | Web application (UI) | <https://practicesoftwaretesting.com> |
 | Swagger API | <https://api.practicesoftwaretesting.com/api/documentation> |
 | Test credentials | `customer@practicesoftwaretesting.com` / `welcome01` |
+| Schedule | 08:30 – 10:00 (open the PR between 09:45 and 10:00) |
 | Base project | Initial Playwright structure (`playwright.config.ts`, `tests/` folder) — see `README.md` |
 
 ## Business requirements
@@ -79,6 +80,8 @@ Answer the 10 questions in the *Theory section* of [`SUBMISSION.md`](SUBMISSION.
 
 ## Submission format
 
+- **Schedule: 08:30 – 10:00.** Open the Pull Request only at the end (**09:45 – 10:00**);
+  commits after 10:00 are not graded.
 - Fork `anaelince/toolshop-exam-base` → branch `exam/<lastname>-<firstname>`.
 - Commits in the format `type(scope): description` (Conventional Commits).
 - Pull Request to `main` titled `[Final Exam] Lastname Firstname`, using the PR template.
