@@ -51,3 +51,6 @@ Thumbs.db
 
 # AI SDLC Pack adoption workspace (local only — never pushed)
 /ai-sdlc-pack/
+
+# Final exam instructor material (answer keys) — local only, never pushed
+/docs/course/final-exam/instructor/
